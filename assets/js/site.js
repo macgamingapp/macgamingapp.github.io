@@ -225,11 +225,14 @@
           </div>
           <button class="sheet__close" type="button" data-close aria-label="Close">${ICON_X}</button>
         </header>
-        <p>MacGaming isn't notarized by Apple yet, so the first launch takes one extra step:</p>
+        <p>MacGaming isn't notarized by Apple yet, so setting it up takes a few extra steps:</p>
         <ol class="steps">
           <li>Open the file you downloaded and drag <strong>MacGaming</strong> into your Applications folder.</li>
           <li>Open MacGaming. macOS says it can't check the app for malicious software. Click <strong>Done</strong>.</li>
           <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down, click <strong>Open Anyway</strong> next to MacGaming, and confirm.</li>
+          <li>Install the game engines once (about 3 GB). Open <strong>Terminal</strong>, paste this line and press Return:
+            <span class="cmd"><code data-cmd>curl -fsSL https://macgamingapp.github.io/install-runtime.sh | bash</code><button class="btn btn--quiet cmd__copy" type="button" data-copy>Copy</button></span>
+            Or double-click <strong>Install Game Engines.command</strong> in the disk image.</li>
         </ol>
         <p class="consent-done__again">Download didn't start? <a data-again href="#">Download again</a></p>
         <div class="consent-done__actions">
@@ -247,6 +250,12 @@
     $("[data-agree]", consent).addEventListener("click", agree);
     $("[data-retry]", consent).addEventListener("click", () => loadTerms());
     $("[data-donate]", consent).addEventListener("click", (e) => { consent.close(); openDonate(e.currentTarget); });
+    $("[data-copy]", consent).addEventListener("click", async (e) => {
+      const b = e.currentTarget;
+      try { await navigator.clipboard.writeText($("[data-cmd]", consent).textContent); b.textContent = "Copied"; }
+      catch { b.textContent = "Select and copy"; }
+      setTimeout(() => { b.textContent = "Copy"; }, 2000);
+    });
   }
 
   function setStatus(text, tone) {
