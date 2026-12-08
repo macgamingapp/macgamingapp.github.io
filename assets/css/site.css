@@ -782,3 +782,5 @@ dialog.sheet[open] { animation: sheet-in .55s var(--spring) both; }
   .consent__foot .btn { width: 100%; }
   .consent__actions { width: 100%; }
 }
+
+.consent-done { overflow-y: auto; overscroll-behavior: contain; }
