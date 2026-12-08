@@ -59,7 +59,32 @@
         <ol class="timeline">
           <li class="entry card felt felt--linen reveal" style="--tilt:-.3deg">
             <div class="entry__meta"><span class="entry__kind">Release</span><time data-mg="releaseDate">December 2026</time></div>
-            <h3>MacGaming <span data-mg="version">0.1.0</span></h3>
+            <h3>MacGaming <span data-mg="version">0.1.1</span></h3>
+            <p>No more Terminal: MacGaming now sets itself up.</p>
+            <h4>What's new</h4>
+            <ul class="list">
+              <li>The first time it opens, MacGaming downloads its game engines and store tools by itself (about 560 MB, once), with progress you can hide, stop and resume.</li>
+              <li>Every engine file comes from its project's official GitHub release and is checked against a known SHA-256 fingerprint before it's used.</li>
+              <li>On a Mac without Rosetta 2, MacGaming opens Apple's own Rosetta installer for you. Click Install and you're done.</li>
+              <li>The disk image no longer has an engine installer to run, and there's no line to paste into Terminal.</li>
+            </ul>
+            <h4>Known limits</h4>
+            <ul class="list">
+              <li>Games with anti-cheat that doesn't run on macOS won't play online.</li>
+              <li>Some games don't run yet.</li>
+              <li>Not notarized by Apple yet: the first launch needs Open Anyway in System Settings › Privacy &amp; Security.</li>
+              <li>Needs a Mac with Apple silicon and macOS 26 or later.</li>
+            </ul>
+            <h4>Checksum</h4>
+            <p>SHA-256: <code data-mg="sha256">listed here when the download goes online</code></p>
+            <div class="entry__actions">
+              <button class="btn btn--big felt felt--lime" type="button" data-download data-magnetic><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download for Mac</span></button>
+              <a class="btn btn--quiet" href="legal.html">Read the license first</a>
+            </div>
+          </li>
+          <li class="entry card felt felt--linen reveal" style="--tilt:.3deg;--i:1">
+            <div class="entry__meta"><span class="entry__kind">Release</span><time>8 December 2026</time></div>
+            <h3>MacGaming 0.1.0</h3>
             <p>The first public release.</p>
             <h4>What's in it</h4>
             <ul class="list">
@@ -79,13 +104,9 @@
               <li>The game engines (Wine, Game Porting Toolkit, DXMT, DXVK) install separately, once, with the engine installer in the download.</li>
             </ul>
             <h4>Checksum</h4>
-            <p>SHA-256: <code data-mg="sha256">listed here when the download goes online</code></p>
-            <div class="entry__actions">
-              <button class="btn btn--big felt felt--lime" type="button" data-download data-magnetic><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download for Mac</span></button>
-              <a class="btn btn--quiet" href="legal.html">Read the license first</a>
-            </div>
+            <p>SHA-256: <code>6ec2c1546a1aaf51730c2faf750326699ea54cb02514bc6dc8b4480eccb6794e</code></p>
           </li>
-          <li class="entry card felt felt--linen reveal" style="--tilt:.4deg;--i:1">
+          <li class="entry card felt felt--linen reveal" style="--tilt:.4deg;--i:2">
             <div class="entry__meta"><span class="entry__kind entry__kind--news">News</span><time>December 2026</time></div>
             <h3>MacGaming has a home</h3>
             <p>This site is where each release, its notes and its download will live. For news between releases, small fixes and answers to questions, follow @Chavacano_Dev on Threads.</p>

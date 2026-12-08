@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DRAFT terms, written in plain language for MacGaming 0.1.0. Have them reviewed before launch. The download sheet loads #license, #privacy and #security from this file. -->
+<!-- DRAFT terms, written in plain language for MacGaming 0.1.1. Have them reviewed before launch. The download sheet loads #license, #privacy and #security from this file. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -134,7 +134,8 @@
             <p>MacGaming connects to these services to do what you ask:</p>
             <ul>
               <li><strong>Steam (Valve), Epic Games and GOG</strong>, to sign you in, load your library and covers, and download your games.</li>
-              <li><strong>GitHub</strong>, to fetch the community anti-cheat list from AreWeAntiCheatYet about once a week, and, when you run the engine installer, to download the game engines and store tools from their projects' release pages.</li>
+              <li><strong>GitHub</strong>, to fetch the community anti-cheat list from AreWeAntiCheatYet about once a week, and, the first time you open the app (or when an engine is missing), to download the game engines and store tools from their projects' release pages. Each file is checked against a known SHA-256 fingerprint before it's used.</li>
+              <li><strong>Apple</strong>, only if your Mac doesn't have Rosetta 2 yet: MacGaming opens macOS's own Rosetta installer, which downloads Rosetta from Apple under Apple's license once you click Install there.</li>
               <li><strong>Microsoft</strong>, to download optional Windows components when you choose to install them.</li>
             </ul>
             <p>Like any internet connection, these services see your IP address and what the app requests. They handle that under their own privacy policies. The games you play may also connect to the internet and collect data under their own terms.</p>
