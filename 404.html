@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · MacGaming</title>
+  <meta name="description" content="This page doesn't exist on the MacGaming website.">
+  <meta name="theme-color" content="#21452F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MacGaming">
+  <meta property="og:title" content="Page not found">
+  <meta property="og:description" content="This page doesn't exist on the MacGaming website.">
+  <meta property="og:image" content="https://macgamingapp.github.io/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/painting.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
+    <filter id="felt-fuzz" x="-3%" y="-8%" width="106%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav felt felt--moss" aria-label="Main">
+      <a class="nav__brand" href="./"><img src="assets/img/icon-128.png" width="34" height="34" alt="">MacGaming</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav__toggle-bars" aria-hidden="true"></span>Menu</button>
+      <ul class="nav__links" id="nav-links">
+          <li><a href="./">Home</a></li>
+          <li><a href="description.html">Description</a></li>
+          <li><a href="releases.html">Releases &amp; News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+  <section class="banner" aria-labelledby="page-title">
+    <canvas class="banner__painting" data-painting="banner" aria-hidden="true"></canvas>
+    <div class="banner__inner">
+      <p class="patch felt felt--linen">Page not found</p>
+      <h1 class="banner__title" id="page-title">This page wandered off</h1>
+      <p class="banner__lede">The link may be old or mistyped. The home page is a click away.</p>
+      <p style="margin-top:1.6rem"><a class="btn felt felt--lime" href="./">Back to the home page</a></p>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <canvas class="grass-strip" data-grass="#183020,#1F3B28,#2B5638,#356B42,#4A8550" aria-hidden="true"></canvas>
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="assets/img/icon-128.png" width="44" height="44" alt="">
+        <div>
+          <strong>MacGaming</strong>
+          <p>Your Windows games, on your Mac. Made by Chavacano Dev.</p>
+        </div>
+      </div>
+      <ul class="site-footer__links">
+        <li><a href="legal.html">License, privacy and security</a></li>
+        <li><a href="https://www.threads.com/@chavacano_dev" data-mg-href="threadsUrl" rel="noopener">@Chavacano_Dev on Threads</a></li>
+      </ul>
+      <p class="site-footer__fine">© 2026 Chavacano Dev. MacGaming is an independent app, not affiliated with or endorsed by Apple, Valve, Epic Games, GOG or Microsoft. Mac and macOS are trademarks of Apple Inc. Game names and art belong to their owners. Type: Fraunces and Syne, SIL Open Font License.</p>
+    </div>
+  </footer>
+</body>
+</html>

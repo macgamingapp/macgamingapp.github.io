@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Releases & News · MacGaming</title>
+  <meta name="description" content="MacGaming release notes, downloads and news from Chavacano Dev.">
+  <meta name="theme-color" content="#21452F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MacGaming">
+  <meta property="og:title" content="MacGaming releases and news">
+  <meta property="og:description" content="MacGaming release notes, downloads and news from Chavacano Dev.">
+  <meta property="og:image" content="https://macgamingapp.github.io/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://macgamingapp.github.io/releases.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/painting.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
+    <filter id="felt-fuzz" x="-3%" y="-8%" width="106%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav felt felt--moss" aria-label="Main">
+      <a class="nav__brand" href="./"><img src="assets/img/icon-128.png" width="34" height="34" alt="">MacGaming</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav__toggle-bars" aria-hidden="true"></span>Menu</button>
+      <ul class="nav__links" id="nav-links">
+          <li><a href="./">Home</a></li>
+          <li><a href="description.html">Description</a></li>
+          <li><a href="releases.html" aria-current="page">Releases &amp; News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+  <section class="banner" aria-labelledby="page-title">
+    <canvas class="banner__painting" data-painting="banner" aria-hidden="true"></canvas>
+    <div class="banner__inner">
+      <p class="patch felt felt--linen">Releases &amp; News</p>
+      <h1 class="banner__title" id="page-title">What's new</h1>
+      <p class="banner__lede">Release notes, downloads and news from Chavacano Dev.</p>
+    </div>
+  </section>
+    <section class="page" aria-label="Releases and news">
+      <canvas class="grass-edge" data-grass="#2B5638,#356B42,#4A8550,#6FA35A,#9CC46A" aria-hidden="true"></canvas>
+      <div class="page__inner">
+        <ol class="timeline">
+          <li class="entry card felt felt--linen reveal" style="--tilt:-.3deg">
+            <div class="entry__meta"><span class="entry__kind">Release</span><time data-mg="releaseDate">December 2026</time></div>
+            <h3>MacGaming <span data-mg="version">0.1.0</span></h3>
+            <p>The first public release.</p>
+            <h4>What's in it</h4>
+            <ul class="list">
+              <li>Sign in to Steam, Epic Games and GOG, and see every game on one shelf.</li>
+              <li>Add Windows games you already have on this Mac.</li>
+              <li>Three speed choices per game: Balanced, Best FPS (with Apple's MetalFX upscaling) and Best Looks.</li>
+              <li>An anti-cheat check before you install, using the AreWeAntiCheatYet community list.</li>
+              <li>Simple mode by default, with technical controls (Wine engines, bottles, the Console) one switch away.</li>
+              <li>Jump Back In, playtime, favourites, collections and several shelf views.</li>
+            </ul>
+            <h4>Known limits</h4>
+            <ul class="list">
+              <li>Games with anti-cheat that doesn't run on macOS won't play online.</li>
+              <li>Some games don't run yet.</li>
+              <li>Not notarized by Apple yet: the first launch needs Open Anyway in System Settings › Privacy &amp; Security.</li>
+              <li>Needs a Mac with Apple silicon and macOS 26 or later.</li>
+            </ul>
+            <h4>Checksum</h4>
+            <p>SHA-256: <code data-mg="sha256">listed here when the download goes online</code></p>
+            <div class="entry__actions">
+              <button class="btn btn--big felt felt--lime" type="button" data-download data-magnetic><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download for Mac</span></button>
+              <a class="btn btn--quiet" href="legal.html">Read the license first</a>
+            </div>
+          </li>
+          <li class="entry card felt felt--linen reveal" style="--tilt:.4deg;--i:1">
+            <div class="entry__meta"><span class="entry__kind entry__kind--news">News</span><time>December 2026</time></div>
+            <h3>MacGaming has a home</h3>
+            <p>This site is where each release, its notes and its download will live. For news between releases, small fixes and answers to questions, follow @Chavacano_Dev on Threads.</p>
+            <div class="entry__actions">
+              <a class="btn btn--quiet" href="https://www.threads.com/@chavacano_dev" data-mg-href="threadsUrl" target="_blank" rel="noopener">Follow on Threads</a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <canvas class="grass-strip" data-grass="#183020,#1F3B28,#2B5638,#356B42,#4A8550" aria-hidden="true"></canvas>
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="assets/img/icon-128.png" width="44" height="44" alt="">
+        <div>
+          <strong>MacGaming</strong>
+          <p>Your Windows games, on your Mac. Made by Chavacano Dev.</p>
+        </div>
+      </div>
+      <ul class="site-footer__links">
+        <li><a href="legal.html">License, privacy and security</a></li>
+        <li><a href="https://www.threads.com/@chavacano_dev" data-mg-href="threadsUrl" rel="noopener">@Chavacano_Dev on Threads</a></li>
+      </ul>
+      <p class="site-footer__fine">© 2026 Chavacano Dev. MacGaming is an independent app, not affiliated with or endorsed by Apple, Valve, Epic Games, GOG or Microsoft. Mac and macOS are trademarks of Apple Inc. Game names and art belong to their owners. Type: Fraunces and Syne, SIL Open Font License.</p>
+    </div>
+  </footer>
+</body>
+</html>

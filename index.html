@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MacGaming: your Windows games, on your Mac</title>
+  <meta name="description" content="MacGaming puts your Steam, Epic Games and GOG games on one shelf and plays them on your Mac. Free, by Chavacano Dev.">
+  <meta name="theme-color" content="#21452F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MacGaming">
+  <meta property="og:title" content="MacGaming: your Windows games, on your Mac">
+  <meta property="og:description" content="MacGaming puts your Steam, Epic Games and GOG games on one shelf and plays them on your Mac. Free, by Chavacano Dev.">
+  <meta property="og:image" content="https://macgamingapp.github.io/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://macgamingapp.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/painting.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
+    <filter id="felt-fuzz" x="-3%" y="-8%" width="106%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <header class="site-header">
+    <nav class="nav felt felt--moss" aria-label="Main">
+      <a class="nav__brand" href="./"><img src="assets/img/icon-128.png" width="34" height="34" alt="">MacGaming</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav__toggle-bars" aria-hidden="true"></span>Menu</button>
+      <ul class="nav__links" id="nav-links">
+          <li><a href="./" aria-current="page">Home</a></li>
+          <li><a href="description.html">Description</a></li>
+          <li><a href="releases.html">Releases &amp; News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="hero__painting" data-painting="meadow" aria-hidden="true"></canvas>
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="patch felt felt--linen">Developed by <strong>Chavacano Dev</strong></p>
+          <h1 class="hero__title" id="hero-title">MacGaming</h1>
+          <p class="hero__lede">Your Windows games, on your Mac.</p>
+          <p class="hero__sub">Steam, Epic Games and GOG on one shelf. Pick a game, press Play, and MacGaming takes care of the Windows part.</p>
+          <div class="hero__actions">
+            <button class="btn btn--big felt felt--lime" type="button" data-download data-magnetic><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download for Mac</span></button>
+            <button class="btn btn--big felt felt--linen" type="button" data-donate data-magnetic><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="#D9482B"><circle cx="12" cy="7.2" r="4.6"/><circle cx="16.6" cy="11" r="4.4"/><circle cx="7.4" cy="11" r="4.4"/><circle cx="12" cy="14.6" r="4.4"/></g><circle cx="12" cy="11" r="2.3" fill="#2A1A1A"/></svg><span>Donate</span></button>
+          </div>
+          <p class="hero__meta felt felt--linen">Free · <span data-mg="requirements">Apple silicon · macOS 26 or later</span> · Version <span data-mg="version">0.1.0</span></p>
+          <noscript><p class="hero__noscript">The download shows the license first, which needs JavaScript. Turn JavaScript on to download.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="lawn" id="tour" aria-labelledby="tour-title">
+      <canvas class="grass-edge" data-grass="#2B5638,#356B42,#4A8550,#6FA35A,#9CC46A" aria-hidden="true"></canvas>
+      <div class="lawn__inner">
+        <header class="lawn__head reveal">
+          <p class="eyebrow">See it working</p>
+          <h2 id="tour-title">A quick tour of MacGaming</h2>
+          <p class="lawn__lede">Your games on one shelf, one switch for speed, and a clear warning before anti-cheat spoils a download.</p>
+        </header>
+        <figure class="video-frame felt felt--linen reveal" style="--tilt:-.35deg">
+          <div class="video-frame__screen" data-video>
+            <video controls playsinline preload="none" poster="media/tour-poster.webp" width="1280" height="720" aria-label="MacGaming tour video">
+              <source src="media/macgaming-tour.mp4" type="video/mp4">
+            </video>
+            <button class="btn btn--big felt felt--lime video-frame__play" type="button" data-play hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Play the tour</span></button>
+          </div>
+          <figcaption><span>The MacGaming tour, 45 seconds</span><span>Draft cut</span></figcaption>
+        </figure>
+        <p class="lawn__sub reveal">Screens from the app. Select one to see it full size.</p>
+        <ul class="gallery" aria-label="Screenshots">
+          <li class="pin reveal" style="--tilt:-1.2deg;--i:0">
+            <button class="pin__button felt felt--linen" type="button" data-shot="assets/img/shots/shelf-full.webp" data-caption="The Shelf: Steam, Epic Games, GOG and this Mac in one place, with your last game under Jump Back In.">
+              <span class="pin__mat"><img src="assets/img/shots/shelf-800.webp" width="800" height="558" alt="MacGaming's Shelf: game boxes from Steam lined up on a shelf, with Blood Strike featured above them" loading="lazy" decoding="async"></span>
+              <span class="pin__caption">The Shelf: Steam, Epic Games, GOG and this Mac in one place, with your last game under Jump Back In.</span>
+            </button>
+          </li>
+          <li class="pin reveal" style="--tilt:0.8deg;--i:1">
+            <button class="pin__button felt felt--linen" type="button" data-shot="assets/img/shots/grid-full.webp" data-caption="Ready to Play: every installed game in a grid, one click from Play.">
+              <span class="pin__mat"><img src="assets/img/shots/grid-800.webp" width="800" height="717" alt="The Ready to Play grid with five installed games, each with a Play button" loading="lazy" decoding="async"></span>
+              <span class="pin__caption">Ready to Play: every installed game in a grid, one click from Play.</span>
+            </button>
+          </li>
+          <li class="pin reveal" style="--tilt:-0.5deg;--i:2">
+            <button class="pin__button felt felt--linen" type="button" data-shot="assets/img/shots/game-page-full.webp" data-caption="A game page: one Play button and one speed choice, Balanced, Best FPS or Best Looks.">
+              <span class="pin__mat"><img src="assets/img/shots/game-page-800.webp" width="800" height="717" alt="A game page for Blood Strike with the speed choice set to Best FPS" loading="lazy" decoding="async"></span>
+              <span class="pin__caption">A game page: one Play button and one speed choice, Balanced, Best FPS or Best Looks.</span>
+            </button>
+          </li>
+          <li class="pin reveal" style="--tilt:1.1deg;--i:0">
+            <button class="pin__button felt felt--linen" type="button" data-shot="assets/img/shots/anticheat-full.webp" data-caption="Before you install, MacGaming warns you when anti-cheat will stop online play.">
+              <span class="pin__mat"><img src="assets/img/shots/anticheat-800.webp" width="580" height="500" alt="A warning that reads: Online play won't work on Mac, with Install Anyway and Cancel buttons" loading="lazy" decoding="async"></span>
+              <span class="pin__caption">Before you install, MacGaming warns you when anti-cheat will stop online play.</span>
+            </button>
+          </li>
+          <li class="pin reveal" style="--tilt:-0.9deg;--i:1">
+            <button class="pin__button felt felt--linen" type="button" data-shot="assets/img/shots/settings-full.webp" data-caption="Simple by default: Wine engines, bottles and the Console stay hidden until you turn on technical controls.">
+              <span class="pin__mat"><img src="assets/img/shots/settings-800.webp" width="800" height="594" alt="MacGaming's Advanced settings with the Show technical controls switch turned off" loading="lazy" decoding="async"></span>
+              <span class="pin__caption">Simple by default: Wine engines, bottles and the Console stay hidden until you turn on technical controls.</span>
+            </button>
+          </li>
+          <li class="pin reveal" style="--tilt:0.6deg;--i:2">
+            <button class="pin__button felt felt--linen" type="button" data-shot="assets/img/shots/tidelamp-full.webp" data-caption="Windows games you already have on this Mac get a box on the shelf too.">
+              <span class="pin__mat"><img src="assets/img/shots/tidelamp-800.webp" width="800" height="445" alt="Tidelamp, a game added from this Mac, shown as a game box with a disc and a Play button" loading="lazy" decoding="async"></span>
+              <span class="pin__caption">Windows games you already have on this Mac get a box on the shelf too.</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <canvas class="grass-strip" data-grass="#183020,#1F3B28,#2B5638,#356B42,#4A8550" aria-hidden="true"></canvas>
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="assets/img/icon-128.png" width="44" height="44" alt="">
+        <div>
+          <strong>MacGaming</strong>
+          <p>Your Windows games, on your Mac. Made by Chavacano Dev.</p>
+        </div>
+      </div>
+      <ul class="site-footer__links">
+        <li><a href="legal.html">License, privacy and security</a></li>
+        <li><a href="https://www.threads.com/@chavacano_dev" data-mg-href="threadsUrl" rel="noopener">@Chavacano_Dev on Threads</a></li>
+      </ul>
+      <p class="site-footer__fine">© 2026 Chavacano Dev. MacGaming is an independent app, not affiliated with or endorsed by Apple, Valve, Epic Games, GOG or Microsoft. Mac and macOS are trademarks of Apple Inc. Game names and art belong to their owners. Type: Fraunces and Syne, SIL Open Font License.</p>
+    </div>
+  </footer>
+</body>
+</html>
